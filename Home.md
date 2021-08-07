@@ -1,0 +1,1 @@
+Welcome to the GoCentral wiki! This wiki will document things related to networking in the "classic" Rock Band games (that is to say, everything before Rock Band 4).
