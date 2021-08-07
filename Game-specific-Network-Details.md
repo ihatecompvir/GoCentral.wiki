@@ -8,6 +8,11 @@ Each Rock Band game uses a different port and access key to connect to its maste
 * Secure Port: 16016
 * User Password: PS3NPDummyPwd
 
+### Wii
+* Access Key: e97dc2ce9904698f84cae429a41b328a
+* Auth Port: 18010
+* Secure Port: 18011
+
 ## The Beatles: Rock Band
 ### PS3
 * Access Key: 88808fd91016c8f2ce3670ca1216a113
