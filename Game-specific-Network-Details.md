@@ -1,8 +1,11 @@
 Each Rock Band game uses a different port and access key to connect to its master server. Here is a list for the games that have been looked at so far. It should be noted that the secure port is defined by the server itself - the game will accept any secure port when it receives the station URL for the secure server, but the standard Harmonix uses is 1 higher than the authentication port.
+
+Older games that aren't Rock Band 3 use an older version of the protocol.
+
 ## All Games
 * RC4 Key: CD&ML
 
-The RC4 key is used to encrypt and decrypt the payload of data packets. It is unknown what CD or ML stand for (likely **C**ana**D**a and **M**ontrea**L**, the location in which Quazal is headquartered) but this same key is used in virtually all games utilizing Quazal Rendez-vous.
+The RC4 key is used to encrypt and decrypt the payload of data packets. It is unknown what CD or ML stand for (likely **C**ana**D**a and **M**ontrea**L**, the location in which Quazal is headquartered) but this same key is used in virtually all games utilizing Quazal Rendez-Vous.
 ## Rock Band 3
 ### PS3
 * Access Key: bfa620c57c2d3bcdf4362a6fa6418e58
@@ -22,7 +25,7 @@ The RC4 key is used to encrypt and decrypt the payload of data packets. It is un
 * Secure Port: 7021
 * User Password: `LSP PASSWORD`
 
-_Note:_ The Xbox 360 utilizes the Xbox Live Server Platform (XLSP) for communication with the master server, and all traffic is encrypted.
+_Note:_ The Xbox 360 utilizes the Xbox Live Server Platform (XLSP) for communication with the master server, and all traffic is encrypted through Microsoft's Secure Gateway server.
 
 ## The Beatles: Rock Band
 ### PS3
@@ -36,4 +39,11 @@ _Note:_ The Xbox 360 utilizes the Xbox Live Server Platform (XLSP) for communica
 * Access Key: bf99796d6674ef63697f453296d7934c
 * Auth Port: 16010
 * Secure Port: 16011
+* User Password: `PS3NPDummyPwd`
+
+## Rock Band 2
+### PS3
+* Access Key: Ey6Ma18
+* Auth Port: 30825
+* Secure Port: 30826
 * User Password: `PS3NPDummyPwd`
