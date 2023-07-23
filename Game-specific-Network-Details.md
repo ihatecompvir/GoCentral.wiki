@@ -47,3 +47,9 @@ _Note:_ The Xbox 360 utilizes the Xbox Live Server Platform (XLSP) for communica
 * Auth Port: 30825
 * Secure Port: 30826
 * User Password: `PS3NPDummyPwd`
+
+### Wii
+* Access Key: Hc5sWq8x
+* Auth Port: 30845
+* Secure Port: 30846
+* User Password: 
