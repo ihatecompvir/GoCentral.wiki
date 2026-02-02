@@ -5,7 +5,7 @@ Older games that aren't Rock Band 3 use an older version of the protocol.
 ## All Games
 * RC4 Key: CD&ML
 
-The RC4 key is used to encrypt and decrypt the payload of data packets. It is unknown what CD or ML stand for (likely **C**ana**D**a and **M**ontrea**L**, the location in which Quazal is headquartered) but this same key is used in virtually all games utilizing Quazal Rendez-Vous.
+The RC4 key is used to encrypt and decrypt the payload of data packets. It is unknown what CD or ML stand for (likely **C**arl **D**ionne and **M**artin **L**avoie, the co-founders of Quazal Technologies) but this same key is used in virtually all games utilizing Quazal Rendez-Vous.
 ## Rock Band 3
 ### PS3
 * Access Key: bfa620c57c2d3bcdf4362a6fa6418e58
